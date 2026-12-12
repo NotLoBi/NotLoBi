@@ -93,7 +93,7 @@
     - Tracker.gg (Gamertag profile and statistic lookup): https://tracker.gg/
     - Twstalker (view and analyze Twitter profiles without an account): https://twstalker.com/
     - twtData (export followers, tweets, lists and Spaces of public X accounts to CSV, plus a free X trends archive by location): https://twtdata.com/
-    - UserSearch (username checker): https://usersearch.org
+    - UserSearch (username checker): https://usersearch.com/
     - Vinted User Info (fetch public Vinted user details via API): https://www.vinted.fr/api/v2/users/{USERID_HERE}
     - WhatsMyName (find a username across multiple media platforms): https://whatsmyname.app/
     - ZabaSearch (find public information on individuals in America): https://www.zabasearch.com/

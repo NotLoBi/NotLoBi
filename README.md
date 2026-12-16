@@ -290,6 +290,7 @@
     - Internet outages live map : https://www.thousandeyes.com/outages/
     - Search for hosts, CVEs and exposed buckets : https://search.odin.io/
     - PulseDive : https://pulsedive.com/
+    - NetAPI (all registered domains per TLD with IP, DNS, registrar and WHOIS dates, new and deleted domains daily) : https://netapi.com/datasets-all-domains/
 
   - <i>SCANNERS</i>
     - DracNMAP (gathering information with nmap help) : https://github.com/Screetsec/Dracnmap

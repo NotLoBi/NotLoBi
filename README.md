@@ -450,6 +450,7 @@
     - 0xScope : https://scan.0xscope.com/
     - ChainAbuse (crypto scams) : https://www.chainabuse.com/reports
     - Blockchain.com : https://www.blockchain.com/explorer
+    - Nanexplorer (Nano / XNO only) : https://nanexplorer.com/
 
   - <i>ONCHAIN ANALYSIS FRAMEWORKS</i>
     - TX Analysis tools : https://graph.org/TX-Analysis-tools-04-19

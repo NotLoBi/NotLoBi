@@ -58,6 +58,7 @@
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Bust%20in%20Silhouette.png" alt="Bust in Silhouette" width="25" height="25" />&ensp;SOCMINT / PEOPLE RELATED
 
   - <i>SOCMINT</i>
+    - Bluesky Viewer (public Bluesky profile with follower counts, join date and the 50 newest posts, CSV export, no account): https://scrapingrabbit.com/free-tools/bluesky-profile-viewer
     - Buster (find person/username/email appearances on multiple media platforms and breaches): https://github.com/sham00n/buster
     - Check Usernames (username checker): https://checkusernames.com/
     - CrossLinked (enumerate LinkedIn users to find valid information): https://github.com/m8sec/CrossLinked

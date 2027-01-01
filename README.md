@@ -276,6 +276,7 @@
     - VirusTotal : https://www.virustotal.com/
     - URLScan : https://urlscan.io/search
     - ScanMalware (analyses URLs in isolated environments, AI classifies suspicious pages by scam type; search past scans by domain, IP, ASN, JARM or favicon hash) : https://scanmalware.com/
+    - Scanify (checks a URL, file or IP for phishing and malware; shows the redirects, domain age and a screenshot of the page) : https://scanify.to/
     - FOFA : http://fofa.info
     - PublicWWW : http://publicwww.com
     - CRT http://crt.sh
